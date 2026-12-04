@@ -367,6 +367,93 @@
                     "click": true
                 }
             }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Crimson Afterhours",
+                "base": "#080205",
+                "layers": [
+                    {
+                        "type": "gradient",
+                        "motion": "still",
+                        "interaction": "none",
+                        "color": "#B50030",
+                        "accent": "#080205",
+                        "count": 1,
+                        "size": 150,
+                        "opacity": 65,
+                        "speed": 0,
+                        "glow": 0,
+                        "direction": 135
+                    },
+                    {
+                        "type": "waves",
+                        "motion": "drift",
+                        "interaction": "none",
+                        "color": "#FF0048",
+                        "accent": "#39000F",
+                        "count": 4,
+                        "size": 80,
+                        "opacity": 35,
+                        "speed": 3,
+                        "glow": 12,
+                        "direction": 135
+                    },
+                    {
+                        "type": "particles",
+                        "motion": "float",
+                        "interaction": "repel",
+                        "color": "#FF174F",
+                        "accent": "#FF7595",
+                        "count": 22,
+                        "size": 4,
+                        "opacity": 85,
+                        "speed": 3,
+                        "glow": 12,
+                        "direction": 270
+                    },
+                    {
+                        "type": "stars",
+                        "motion": "pulse",
+                        "interaction": "repel",
+                        "color": "#FFFFFF",
+                        "accent": "#FFB3C7",
+                        "count": 10,
+                        "size": 3,
+                        "opacity": 65,
+                        "speed": 2,
+                        "glow": 6,
+                        "direction": 0
+                    },
+                    {
+                        "type": "particles",
+                        "motion": "drift",
+                        "interaction": "attract",
+                        "color": "#FF003C",
+                        "accent": "#FFFFFF",
+                        "count": 8,
+                        "size": 5,
+                        "opacity": 90,
+                        "speed": 4,
+                        "glow": 12,
+                        "direction": 315
+                    }
+                ],
+                "cursor": {
+                    "shape": "glow",
+                    "trail_shape": "star",
+                    "color": "#FF0048",
+                    "trail_color": "#FFB3C7",
+                    "size": 30,
+                    "density": 12,
+                    "trail_size": 4,
+                    "replace": true,
+                    "click": true
+                }
+            }
         }
     ]
 }
