@@ -1,0 +1,372 @@
+{
+    "version": 1,
+    "designs": [
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Cosmic Universe",
+                "base": "#030510",
+                "layers": [
+                    {
+                        "type": "stars",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#a8c5ff",
+                        "accent": "#d4af37",
+                        "count": 30,
+                        "size": 3,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#a8c5ff",
+                    "trail_color": "#d4af37",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Golden Luxury",
+                "base": "#130e05",
+                "layers": [
+                    {
+                        "type": "particles",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#d4af37",
+                        "accent": "#fff3c9",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#d4af37",
+                    "trail_color": "#fff3c9",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Ocean Dreams",
+                "base": "#031b28",
+                "layers": [
+                    {
+                        "type": "bubbles",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#44c8e8",
+                        "accent": "#087e9b",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#44c8e8",
+                    "trail_color": "#087e9b",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Cyber Grid",
+                "base": "#09051a",
+                "layers": [
+                    {
+                        "type": "grid",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#df39b4",
+                        "accent": "#7865ff",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#df39b4",
+                    "trail_color": "#7865ff",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Winter Silence",
+                "base": "#091b30",
+                "layers": [
+                    {
+                        "type": "snow",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#ffffff",
+                        "accent": "#a8c5ff",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#ffffff",
+                    "trail_color": "#a8c5ff",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Rose Aurora",
+                "base": "#210b24",
+                "layers": [
+                    {
+                        "type": "waves",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#ff90c2",
+                        "accent": "#a78bfa",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#ff90c2",
+                    "trail_color": "#a78bfa",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Emerald Geometry",
+                "base": "#061b16",
+                "layers": [
+                    {
+                        "type": "shapes",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#38d9a9",
+                        "accent": "#a7f3d0",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#38d9a9",
+                    "trail_color": "#a7f3d0",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Planet Drift",
+                "base": "#080b1a",
+                "layers": [
+                    {
+                        "type": "planets",
+                        "motion": "drift",
+                        "interaction": "repel",
+                        "color": "#7c9fff",
+                        "accent": "#f5a65b",
+                        "count": 30,
+                        "size": 12,
+                        "opacity": 75,
+                        "speed": 2,
+                        "glow": 3,
+                        "direction": 45
+                    }
+                ],
+                "cursor": {
+                    "shape": "star",
+                    "trail_shape": "dot",
+                    "color": "#7c9fff",
+                    "trail_color": "#f5a65b",
+                    "size": 24,
+                    "density": 10,
+                    "trail_size": 3,
+                    "replace": false,
+                    "click": true
+                }
+            }
+        },
+        {
+            "creator": "AR Elements",
+            "license": "CC0-1.0",
+            "design": {
+                "version": 1,
+                "name": "Golden Ascension",
+                "base": "#080B04",
+                "layers": [
+                    {
+                        "type": "gradient",
+                        "motion": "still",
+                        "interaction": "none",
+                        "color": "#59640B",
+                        "accent": "#080B04",
+                        "count": 1,
+                        "size": 150,
+                        "opacity": 75,
+                        "speed": 0,
+                        "glow": 0,
+                        "direction": 90
+                    },
+                    {
+                        "type": "waves",
+                        "motion": "drift",
+                        "interaction": "none",
+                        "color": "#D9E52B",
+                        "accent": "#778A12",
+                        "count": 3,
+                        "size": 65,
+                        "opacity": 22,
+                        "speed": 2,
+                        "glow": 10,
+                        "direction": 90
+                    },
+                    {
+                        "type": "particles",
+                        "motion": "float",
+                        "interaction": "repel",
+                        "color": "#F4FF49",
+                        "accent": "#FFFBC7",
+                        "count": 20,
+                        "size": 4,
+                        "opacity": 85,
+                        "speed": 4,
+                        "glow": 12,
+                        "direction": 270
+                    },
+                    {
+                        "type": "stars",
+                        "motion": "pulse",
+                        "interaction": "repel",
+                        "color": "#FFFFFF",
+                        "accent": "#EFFF69",
+                        "count": 12,
+                        "size": 5,
+                        "opacity": 90,
+                        "speed": 3,
+                        "glow": 10,
+                        "direction": 0
+                    },
+                    {
+                        "type": "particles",
+                        "motion": "drift",
+                        "interaction": "attract",
+                        "color": "#A5F3FF",
+                        "accent": "#FFFFFF",
+                        "count": 8,
+                        "size": 3,
+                        "opacity": 95,
+                        "speed": 5,
+                        "glow": 12,
+                        "direction": 315
+                    }
+                ],
+                "cursor": {
+                    "shape": "glow",
+                    "trail_shape": "star",
+                    "color": "#F4FF49",
+                    "trail_color": "#A5F3FF",
+                    "size": 32,
+                    "density": 12,
+                    "trail_size": 5,
+                    "replace": true,
+                    "click": true
+                }
+            }
+        }
+    ]
+}
